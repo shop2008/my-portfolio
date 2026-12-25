@@ -2,9 +2,11 @@ import React from "react";
 
 export default function Skills() {
   const skills = [
+    "C#",
+    "JavaScript",
+    "Vue.js",
     "Java",
     "Kotlin",
-    "JavaScript",
     "TypeScript",
     "Android",
     "iOS",

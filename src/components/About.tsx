@@ -28,7 +28,8 @@ const About: React.FC = () => {
           <p className="text-body-large text-text mb-8 font-light">
             I&apos;m a software developer based in Winnipeg with over a decade
             of experience, from building Android messaging apps to developing
-            workforce management software.
+            workforce management software. I currently work with C#, JavaScript,
+            and Vue.js.
           </p>
           <p className="text-body-large text-text font-light">
             I use Claude Code and OpenAI Codex for AI-assisted development.
