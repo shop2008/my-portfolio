@@ -18,14 +18,14 @@ export default function Hero() {
         </h1>
         <div data-aos="fade-up" className="mb-8">
           <p className="text-heading-3 font-semibold text-secondary">
-            Web Developer | Mobile Developer | Fullstack Developer
+            Full-Stack &amp; Mobile Developer
           </p>
         </div>
         <p
           data-aos="fade-up"
           className="text-body-large text-text max-w-2xl mx-auto mb-12"
         >
-          Crafting innovative digital solutions with cutting-edge technologies
+          I build web and mobile apps with AI-assisted tools and integrate generative AI into products.
         </p>
         <div
           data-aos="fade-up"

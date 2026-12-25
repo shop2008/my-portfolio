@@ -11,7 +11,10 @@ const StructuredData = () => {
       "https://www.linkedin.com/in/gigi-wang-tech/",
       "https://github.com/shop2008",
     ],
-    skills: [
+    knowsAbout: [
+      "AI-assisted development",
+      "OpenAI Codex",
+      "Gemini API",
       "Android",
       "iOS",
       "Flutter",
@@ -23,7 +26,7 @@ const StructuredData = () => {
     ],
     worksFor: {
       "@type": "Organization",
-      name: "Freelance",
+      name: "Payworks",
     },
   };
 

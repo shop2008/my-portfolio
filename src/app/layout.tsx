@@ -20,7 +20,7 @@ const spaceMono = Space_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://gigitech.ca"),
-  title: "GiGiTech | Gigi Wang - Full Stack Developer Portfolio",
+  title: "GiGiTech | Gigi Wang – Full-Stack & Mobile Developer",
   alternates: {
     canonical: "https://gigitech.ca",
   },
@@ -28,15 +28,15 @@ export const metadata: Metadata = {
     icon: "/logo.svg",
   },
   description:
-    "Explore Gigi Wang's portfolio, a Full Stack Developer specializing in web and mobile development. Find Gigi's latest projects and technical expertise.",
+    "Explore Gigi Wang’s web and mobile projects, from Android apps to AI-powered movie recommendations, and her work with AI-assisted development tools.",
   keywords:
-    "GiGiTech, Gigi Wang, Gigi Developer, GigiWang, GigiWang Developer, Full Stack Developer, Mobile Developer, Web Developer, React, Next.js, Flutter, Android, iOS",
+    "GiGiTech, Gigi Wang, Gigi Developer, GigiWang, GigiWang Developer, Full Stack Developer, Mobile Developer, Web Developer, React, Next.js, Flutter, Android, iOS, AI-assisted development, OpenAI Codex, Gemini API",
   authors: [{ name: "Gigi Wang", url: "https://gigitech.ca" }],
   creator: "Gigi Wang",
   openGraph: {
-    title: "GigiTech | Gigi Wang - Full Stack Developer Portfolio",
+    title: "GiGiTech | Gigi Wang – Full-Stack & Mobile Developer",
     description:
-      "GiGiTech is the professional portfolio of Gigi Wang, a Full Stack Developer specializing in web and mobile development. Find Gigi's latest projects and technical expertise.",
+      "Explore Gigi Wang’s web and mobile projects, from Android apps to AI-powered movie recommendations, and her work with AI-assisted development tools.",
     type: "website",
     url: "https://gigitech.ca",
     siteName: "GiGiTech",
@@ -54,9 +54,9 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@gigitech",
     creator: "@gigitech",
-    title: "GigiTech | Gigi Wang - Full Stack Developer",
+    title: "GiGiTech | Gigi Wang – Full-Stack & Mobile Developer",
     description:
-      "Full Stack Developer specializing in web and mobile development",
+      "Explore Gigi Wang’s web and mobile projects, from Android apps to AI-powered movie recommendations, and her work with AI-assisted development tools.",
   },
 };
 

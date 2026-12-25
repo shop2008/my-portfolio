@@ -26,16 +26,15 @@ const About: React.FC = () => {
         </div>
         <div data-aos="fade-left" className="md:w-2/3">
           <p className="text-body-large text-text mb-8 font-light">
-            I&apos;m passionate about web, mobile, and fullstack development.
-            With a keen eye for design and a love for cutting-edge technologies,
-            I create engaging and responsive digital experiences that leave a
-            lasting impression.
+            I&apos;m a software developer based in Winnipeg with over a decade
+            of experience, from building Android messaging apps to developing
+            workforce management software at Payworks.
           </p>
           <p className="text-body-large text-text font-light">
-            My journey in tech has led me through various roles, from Mobile
-            development to fullstack web applications. I thrive on challenges
-            and continuously seek to expand my skillset to stay at the forefront
-            of the ever-evolving tech landscape.
+            I use OpenAI Codex to help write code and automate development tasks.
+            I also build AI features into my own projects. In Movie Maestro,
+            I connected a React app to the Gemini API through a Node.js backend
+            to recommend movies based on each viewer&apos;s preferences.
           </p>
         </div>
       </div>
