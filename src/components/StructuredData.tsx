@@ -13,6 +13,7 @@ const StructuredData = () => {
     ],
     knowsAbout: [
       "AI-assisted development",
+      "Claude Code",
       "OpenAI Codex",
       "Gemini API",
       "Android",

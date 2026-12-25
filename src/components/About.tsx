@@ -28,10 +28,10 @@ const About: React.FC = () => {
           <p className="text-body-large text-text mb-8 font-light">
             I&apos;m a software developer based in Winnipeg with over a decade
             of experience, from building Android messaging apps to developing
-            workforce management software at Payworks.
+            workforce management software.
           </p>
           <p className="text-body-large text-text font-light">
-            I use OpenAI Codex to help write code and automate development tasks.
+            I use Claude Code and OpenAI Codex for AI-assisted development.
             I also build AI features into my own projects. In Movie Maestro,
             I connected a React app to the Gemini API through a Node.js backend
             to recommend movies based on each viewer&apos;s preferences.

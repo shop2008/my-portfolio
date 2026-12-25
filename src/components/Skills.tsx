@@ -24,7 +24,7 @@ export default function Skills() {
   ];
 
   const groups = [
-    { title: "AI & Automation", items: ["AI-assisted development", "OpenAI Codex", "Gemini API", "Workflow automation"] },
+    { title: "AI & Automation", items: ["AI-assisted development", "Claude Code", "OpenAI Codex", "Gemini API", "Workflow automation"] },
     { title: "Development & Infrastructure", items: skills },
   ];
 
