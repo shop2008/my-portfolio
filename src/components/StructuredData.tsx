@@ -6,7 +6,7 @@ const StructuredData = () => {
     "@type": "Person",
     name: "Gigi Wang",
     jobTitle: "Full Stack & Mobile Developer",
-    url: "https://www.gigitech.me",
+    url: "https://gigitech.ca",
     sameAs: [
       "https://www.linkedin.com/in/gigi-wang-tech/",
       "https://github.com/shop2008",

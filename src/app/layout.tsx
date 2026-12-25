@@ -19,10 +19,10 @@ const spaceMono = Space_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.gigitech.me"),
+  metadataBase: new URL("https://gigitech.ca"),
   title: "GiGiTech | Gigi Wang - Full Stack Developer Portfolio",
   alternates: {
-    canonical: "https://www.gigitech.me",
+    canonical: "https://gigitech.ca",
   },
   icons: {
     icon: "/logo.svg",
@@ -31,14 +31,14 @@ export const metadata: Metadata = {
     "Explore Gigi Wang's portfolio, a Full Stack Developer specializing in web and mobile development. Find Gigi's latest projects and technical expertise.",
   keywords:
     "GiGiTech, Gigi Wang, Gigi Developer, GigiWang, GigiWang Developer, Full Stack Developer, Mobile Developer, Web Developer, React, Next.js, Flutter, Android, iOS",
-  authors: [{ name: "Gigi Wang", url: "https://www.gigitech.me" }],
+  authors: [{ name: "Gigi Wang", url: "https://gigitech.ca" }],
   creator: "Gigi Wang",
   openGraph: {
     title: "GigiTech | Gigi Wang - Full Stack Developer Portfolio",
     description:
       "GiGiTech is the professional portfolio of Gigi Wang, a Full Stack Developer specializing in web and mobile development. Find Gigi's latest projects and technical expertise.",
     type: "website",
-    url: "https://www.gigitech.me",
+    url: "https://gigitech.ca",
     siteName: "GiGiTech",
     locale: "en_US",
     images: [
